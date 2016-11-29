@@ -58,4 +58,5 @@
 | Redakcja rodziału II i IV        | 09.12.16 |                    |
 | Redakcja rozdziału I i III       | 16.12.16 |                    |
 | Redakcja rozdziału V             | 23.12.16 |                    |
+| Złożenie projektu u promotora    | 02.01.17 |                    |
 
