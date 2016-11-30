@@ -19,14 +19,15 @@
 + Zakres pracy
 
 ##### 2. Filtracja adaptacyjna
++ Filtr niezmienny w czasie a zakłócenia w telekomunikacji
 + Algorytm LMS jako filtr adaptacyjny
     - struktura i działanie
-+ proponowane środki implementacyjne i narzędziowe
-    - Języki programowania: Python, C++
 
 ##### 3. Radio Programowalne USRP
 + Paramerty sprzętowe jako czynnik determinujący zakres filtracji
     - filtracja szumów pasmowych
++ Proponowane środki implementacyjne i narzędziowe
+    - Języki programowania: Python, C++
 
 ##### 4. Architektura systemu odbiornika
 + Środowisko symulacyjne:
