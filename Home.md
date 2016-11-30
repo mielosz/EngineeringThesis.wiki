@@ -18,8 +18,9 @@
 + Cel pracy
 + Zakres pracy
 
-##### 2. Filtracja adaptacyjna
+##### 2. Filtracja
 + Filtr niezmienny w czasie a zakłócenia w telekomunikacji
++ Oddzielenie sygnału od szumu
 + Algorytm LMS jako filtr adaptacyjny
     - struktura i działanie
 
