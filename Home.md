@@ -56,7 +56,7 @@
 | Zadanie                          | Termin   |       Status       |
 |----------------------------------|----------|:------------------:|
 | Przygotowanie konspektu pracy    | 28.11.16 | :white_check_mark: |
-| Opracowanie symulacji filtra LMS | 02.12.16 |                    |
+| Opracowanie symulacji filtra LMS | 02.12.16 | :white_check_mark: |
 | Redakcja rodziału II i IV        | 09.12.16 |                    |
 | Redakcja rozdziału I i III       | 16.12.16 |                    |
 | Redakcja rozdziału V             | 23.12.16 |                    |
