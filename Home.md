@@ -36,6 +36,10 @@
 + Implementacja źródła szumu i sygnału
     - szum wąskopasmowy i szerokopasmowy
     - sygnał sinusoidalny i szerokopasmowy
+    - Modelowanie kanału transmisyjnego
++ Equalizacja zakłóceń
+    - Sekwencja treningowa
+    - Tryb decyzyjny Decision-directed mode
 + Badanie zdolności śledzenia przez filtry adaptacyjne
 
 ##### 5. Wyniki eksperymentów
