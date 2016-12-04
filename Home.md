@@ -24,19 +24,18 @@
 + Algorytm LMS jako filtr adaptacyjny
     - struktura i działanie
 
-##### 3. Radio Programowalne USRP
-+ Paramerty sprzętowe jako czynnik determinujący zakres filtracji
-    - filtracja szumów pasmowych
-+ Proponowane środki implementacyjne i narzędziowe
-    - Języki programowania: Python, C++
-
-##### 4. Architektura systemu odbiornika
+##### 3. Modelowanie środowiska propagacji
++ Symulowanie zakłóceń 
+    - fali ciągłej CW
+    - szumu addytywnego wąskopasmowego i szerkopasmowego
+    - związanych z propagacją wielodrogową
 + Środowisko symulacyjne:
     - GnuRadio
-+ Implementacja źródła szumu i sygnału
-    - szum wąskopasmowy i szerokopasmowy
-    - sygnał sinusoidalny i szerokopasmowy
-    - Modelowanie kanału transmisyjnego
+
+
+##### 4. Architektura systemu odbiornika
++ Radio USRP
+    - Paramerty sprzętowe jako czynnik determinujący zakres filtracji
 + Equalizacja zakłóceń
     - Sekwencja treningowa
     - Tryb decyzyjny Decision-directed mode
@@ -61,8 +60,11 @@
 |----------------------------------|----------|:------------------:|
 | Przygotowanie konspektu pracy    | 28.11.16 | :white_check_mark: |
 | Opracowanie symulacji filtra LMS | 02.12.16 | :white_check_mark: |
-| Redakcja rodziału II i IV        | 09.12.16 |                    |
-| Redakcja rozdziału I i III       | 16.12.16 |                    |
-| Redakcja rozdziału V             | 23.12.16 |                    |
+| Redakcja rodziału III            | 09.12.16 |                    |
+| Redakcja rozdziału II i IV       | 16.12.16 |                    |
+| Redakcja rozdziału I             | 23.12.16 |                    |
+| Redakcja rozdziału V             | 30.12.16 |                    |
 | Złożenie projektu u promotora    | 02.01.17 |                    |
+| Końcowa wersja pracy             | 15.01.17 |                    |
+| Ostateczny termin złożenia pracy | 23.01.17 |                    |
 
